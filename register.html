@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - GuitarHub</title>
+    <link rel="stylesheet" href="css/register.css">
+ <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Bagus<span>Guitar</span></div>
+            <nav>
+                <ul>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Home.com" target="_blank" rel="noopener noreferrer">Home</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Products.com" target="_blank" rel="noopener noreferrer">Products</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Showrooms.com" target="_blank" rel="noopener noreferrer">Showrooms</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Contact.com" target="_blank" rel="noopener noreferrer">Contact</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-About.com" target="_blank" rel="noopener noreferrer">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Register Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Create Account</h1>
+            <p>Join our community and get exclusive access to products and offers</p>
+        </div>
+    </section>
+
+    <!-- Register Form -->
+    <section class="form-section">
+        <div class="form-container">
+            <div class="form-box">
+                <h3 class="form-title">Create New Account</h3>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="regName">Full Name</label>
+                        <input type="text" id="regName" name="regName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">Email Address</label>
+                        <input type="email" id="regEmail" name="regEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPhone">Phone Number</label>
+                        <input type="tel" id="regPhone" name="regPhone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Password</label>
+                        <input type="password" id="regPassword" name="regPassword" placeholder="Create a password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regConfirmPassword">Confirm Password</label>
+                        <input type="password" id="regConfirmPassword" name="regConfirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regAddress">Address</label>
+                        <textarea id="regAddress" name="regAddress" placeholder="Enter your address" required></textarea>
+                    </div>
+                    <div class="terms-agreement">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the Terms & Conditions and Privacy Policy</label>
+                    </div>
+                    <button type="submit" class="btn">Register</button>
+                    <div class="form-links">
+                        <p>Already have an account? <a href="login.html" style="color: #d4af37; text-decoration: none;">Login here</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>

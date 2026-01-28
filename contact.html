@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GuitarHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Guitar<span>Hub</span></div>
+            <nav>
+                <ul>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Home.com" target="_blank" rel="noopener noreferrer">Home</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Products.com" target="_blank" rel="noopener noreferrer">Products</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Showrooms.com" target="_blank" rel="noopener noreferrer">Showrooms</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-Contact.com" target="_blank" rel="noopener noreferrer">Contact</a></li>
+                    <li><a href="https://www.BagusGuitar-GuitarHub-About.com" target="_blank" rel="noopener noreferrer">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our team for inquiries and support</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="form-section">
+        <div class="form-container">
+            <div class="form-box">
+                <h3 class="form-title">Contact Information</h3>
+                <p><strong>Email:</strong> info@guitarhub.com</p>
+                <p><strong>Phone:</strong> +62 813 3546 1591</p>
+                <p><strong>Address:</strong> Jl. Veteran, Klojen, Kota Malang, Jawa Timur</p>
+                <br>
+                <h4 class="form-title">Business Hours</h4>
+                <p>Monday - Saturday: 11am - 8pm</p>
+                <p>Sunday: Closed</p>
+            </div>
+            <div class="form-box">
+                <h3 class="form-title">Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Your Name</label>
+                        <input type="text" id="contactName" name="contactName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">Subject</label>
+                        <input type="text" id="contactSubject" name="contactSubject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="contactMessage" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>GuitarHub</h3>
+                <p>Your premium destination for high-quality guitars, amplifiers, and accessories from top brands worldwide.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Email: info@guitarhub.com</li>
+                    <li>Phone: +62 813 3546 1591</li>
+                    <li>Address: Jl. Veteran, Klojen, Kota Malang, Jawa Timur</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 GuitarHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message sent successfully!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
